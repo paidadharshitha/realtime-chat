@@ -1,0 +1,16 @@
+node_modules/
+client/dist/
+.env
+server/.env
+.env.*
+!.env.example
+*.log
+.runtime/
+.DS_Store
+.impeccable/
+*.zip
+*.archive.gz
+docs/superpowers/
+docs/screenshots/*
+!docs/screenshots/upgrade-*.jpg
+!docs/screenshots/refinements-*.jpg
